@@ -1,0 +1,1 @@
+Diese Anwendung ist ein privates Backup-Tool für den Eigengebrauch. Sie greift ausschließlich auf Dateien im Google Drive des Betreibers zu, die sie selbst erstellt hat (Scope drive.file). Es werden keine Daten an Dritte weitergegeben, nicht ausgewertet und nicht an anderer Stelle gespeichert.
